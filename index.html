@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ولت — فروشگاه تجهیزات گیمینگ نسل بعد | VOLT</title>
+  <meta name="description" content="ولت، فروشگاه کیوریت شده تجهیزات گیمینگ حرفه‌ای. فقط پرچم‌دارها، فقط برای کسانی که بازی را جدی می‌گیرند.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 rx=%2220%22 fill=%22%23D9FF00%22/><text y=%22.9em%22 x=%2250%%22 text-anchor=%22middle%22 font-size=%2260%22 font-family=%22monospace%22>•</text></svg>">
+</head>
+<body>
+  <!-- NOISE -->
+  <div class="noise"></div>
+  <!-- CURSOR -->
+  <div class="cursor" id="cursor">
+    <div class="cursor-dot"></div>
+    <div class="cursor-ring"></div>
+    <span class="cursor-label">مشاهده</span>
+  </div>
+
+  <!-- PROGRESS -->
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <!-- HEADER -->
+  <header class="header" id="header">
+    <div class="header-inner">
+      <a class="logo" href="#">
+        <span class="logo-dot"></span>
+        <span class="logo-text-en">VOLT</span>
+        <span class="logo-text-fa">ولت</span>
+      </a>
+      <nav class="nav" id="nav">
+        <a href="#shop" class="nav-link">فروشگاه<span class="en">/SHOP</span></a>
+        <a href="#lab" class="nav-link">آزمایشگاه<span class="en">/LAB</span></a>
+        <a href="#mag" class="nav-link">مجله<span class="en">/MAG</span></a>
+        <a href="#about" class="nav-link">درباره<span class="en">/ABOUT</span></a>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-btn" id="cartBtn" aria-label="سبد خرید">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 6h15l-1.5 9h-13z"/><path d="M6 6L5 2H2"/><circle cx="9" cy="20" r="1.5"/><circle cx="18" cy="20" r="1.5"/></svg>
+          <span class="cart-count" id="cartCount">0</span>
+        </button>
+        <a href="#" class="btn btn-small btn-accent magnetic">ورود / عضویت</a>
+        <button class="burger" id="burger"><span></span><span></span></button>
+      </div>
+    </div>
+    <div class="mobile-nav" id="mobileNav">
+      <a href="#shop">فروشگاه</a>
+      <a href="#lab">آزمایشگاه</a>
+      <a href="#mag">مجله</a>
+      <a href="#about">درباره ما</a>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="hero-grid-lines"></div>
+    <div class="container hero-container">
+      <div class="hero-content">
+        <div class="eyebrow reveal">
+          <span class="eyebrow-dot"></span>
+          <span>موجودی جدید — زمستان ۱۴۰۴</span>
+          <span class="eyebrow-en">NEW DROP 014</span>
+        </div>
+        <h1 class="hero-title">
+          <span class="line reveal-delay-1">بازی را</span>
+          <span class="line accent-stroke reveal-delay-2">جدی بگیر.</span>
+          <span class="line small-line reveal-delay-3">فقط پرچم‌دارها، بدون حاشیه.</span>
+        </h1>
+        <p class="hero-desc reveal-delay-4">
+          ولت یک فروشگاه معمولی نیست. ما تجهیزات گیمینگ را مثل یک گالری کیوریت می‌کنیم — از کنترلر DualSense Edge تا کیبوردهای کاستوم. هر محصول تست شده، تایید شده، برای پیروزی.
+        </p>
+        <div class="hero-ctas reveal-delay-5">
+          <a href="#shop" class="btn btn-primary magnetic">
+            <span>ورود به فروشگاه</span>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+          <a href="#lab" class="btn btn-ghost">
+            <span class="play-icon">▶</span>
+            تماشای داستان ولت
+          </a>
+        </div>
+        <div class="hero-stats reveal-delay-6">
+          <div class="stat">
+            <strong>۴.۹/۵</strong>
+            <span>رضایت از ۲,۸۴۱ گیمر</span>
+          </div>
+          <div class="stat-line"></div>
+          <div class="stat">
+            <strong>+۱۲۰</strong>
+            <span>ساعت تست هر محصول</span>
+          </div>
+          <div class="stat-line"></div>
+          <div class="stat">
+            <strong>۲۴ساعته</strong>
+            <span>ارسال اکسپرس تهران</span>
+          </div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-image-wrap" id="heroTilt">
+          <div class="hero-glow"></div>
+          <img src="./images/hero-console.jpg" alt="کنسول پرمیوم" class="hero-img" />
+          <div class="hero-card floating-card">
+            <div class="card-top">
+              <span class="live-dot"></span>
+              <span>موجود در انبار</span>
+            </div>
+            <div class="card-title">PlayStation 5 Pro — Volt Edition</div>
+            <div class="card-meta">
+              <span class="price">۶۸,۵۰۰,۰۰۰ تومان</span>
+              <span class="old-price">۷۲,۰۰۰,۰۰۰</span>
+            </div>
+          </div>
+          <div class="hero-badge badge-1">گیگابیت / کمترین تاخیر</div>
+          <div class="hero-badge badge-2">تست شده در VOLT LAB</div>
+        </div>
+      </div>
+    </div>
+    <div class="hero-bottom-bar">
+      <div class="marquee" data-speed="0.8">
+        <div class="marquee-track">
+          <span>RAZER • LOGITECH G • PLAYSTATION • XBOX • STEELSERIES • ASUS ROG • VOLT SELECT • </span>
+          <span>RAZER • LOGITECH G • PLAYSTATION • XBOX • STEELSERIES • ASUS ROG • VOLT SELECT • </span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SELECTED CATEGORIES -->
+  <section class="categories" id="shop">
+    <div class="container">
+      <div class="section-head">
+        <h2 class="section-title"><span class="en-label">01 / CATEGORIES</span>دپارتمان‌ها</h2>
+        <p>هر دسته با دقت انتخاب شده، بدون شلوغی. فقط چیزی که یک پرو پلیر نیاز دارد.</p>
+      </div>
+      <div class="cat-grid">
+        <a href="#" class="cat-card cat-large" data-cursor="کاوش">
+          <img src="./images/setup-dark.jpg" alt="ستاپ کامل" />
+          <div class="cat-overlay"></div>
+          <div class="cat-content">
+            <span class="cat-num">۰۱</span>
+            <h3>کنسول‌ها و پی‌سی</h3>
+            <p>PS5 Pro / Xbox Series X / پی‌سی‌های کاستوم ولت</p>
+            <span class="cat-arrow">↗</span>
+          </div>
+        </a>
+        <a href="#" class="cat-card" data-cursor="کاوش">
+          <img src="./images/product-headset.jpg" alt="هدست" />
+          <div class="cat-overlay"></div>
+          <div class="cat-content">
+            <span class="cat-num">۰۲</span>
+            <h3>صدا و ارتباط</h3>
+            <p>هدست، میکروفن، ساندکارت</p>
+            <span class="cat-arrow">↗</span>
+          </div>
+        </a>
+        <a href="#" class="cat-card" data-cursor="کاوش">
+          <img src="./images/product-keyboard.jpg" alt="کیبورد" />
+          <div class="cat-overlay"></div>
+          <div class="cat-content">
+            <span class="cat-num">۰۳</span>
+            <h3>کنترل و دقت</h3>
+            <p>کیبورد، ماوس، کنترلر</p>
+            <span class="cat-arrow">↗</span>
+          </div>
+        </a>
+        <a href="#" class="cat-card cat-wide" data-cursor="کاوش">
+          <img src="./images/product-chair.jpg" alt="صندلی گیمینگ" />
+          <div class="cat-overlay"></div>
+          <div class="cat-content">
+            <span class="cat-num">۰۴</span>
+            <h3>فضای بازی</h3>
+            <p>صندلی، میز، نورپردازی و آکوستیک</p>
+            <span class="cat-arrow">↗</span>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURED DROP -->
+  <section class="drop">
+    <div class="container">
+      <div class="section-head row-head">
+        <div>
+          <h2 class="section-title"><span class="en-label">02 / VOLT SELECT</span>دراپ این هفته — تایید شده در لب</h2>
+        </div>
+        <div class="filter-tabs" id="filterTabs">
+          <button class="tab active" data-filter="all">همه</button>
+          <button class="tab" data-filter="audio">صدا</button>
+          <button class="tab" data-filter="control">کنترل</button>
+          <button class="tab" data-filter="setup">ستاپ</button>
+        </div>
+      </div>
+
+      <div class="product-grid" id="productGrid">
+        <!-- Product 1 -->
+        <div class="product-card" data-cat="audio" data-cursor="افزودن">
+          <div class="product-img-wrap">
+            <span class="product-badge">جدید</span>
+            <span class="product-like">♡</span>
+            <img src="./images/product-headset.jpg" alt="هدست" />
+          </div>
+          <div class="product-info">
+            <div class="product-brand">SteelSeries × VOLT</div>
+            <h3 class="product-name">Arctis Nova Pro Wireless — نسخه ولت</h3>
+            <div class="product-specs">
+              <span>ANC + دو باتری</span><span>•</span><span>تاخیر ۱۱ms</span>
+            </div>
+            <div class="product-bottom">
+              <span class="product-price">۱۴,۲۹۰,۰۰۰ <small>تومان</small></span>
+              <button class="add-btn" data-add>＋</button>
+            </div>
+          </div>
+        </div>
+        <!-- Product 2 -->
+        <div class="product-card" data-cat="control" data-cursor="افزودن">
+          <div class="product-img-wrap">
+            <span class="product-badge accent">پرفروش</span>
+            <img src="./images/product-keyboard.jpg" alt="کیبورد" />
+          </div>
+          <div class="product-info">
+            <div class="product-brand">Wooting</div>
+            <h3 class="product-name">Wooting 80HE — فشرده، آنالوگ</h3>
+            <div class="product-specs"><span>Hall Effect</span><span>•</span><span>Rapid Trigger</span></div>
+            <div class="product-bottom">
+              <span class="product-price">۱۱,۹۰۰,۰۰۰ <small>تومان</small></span>
+              <button class="add-btn" data-add>＋</button>
+            </div>
+          </div>
+        </div>
+        <!-- Product 3 -->
+        <div class="product-card" data-cat="control" data-cursor="افزودن">
+          <div class="product-img-wrap">
+            <img src="./images/product-controller.jpg" alt="کنترلر" />
+          </div>
+          <div class="product-info">
+            <div class="product-brand">SCUF × VOLT</div>
+            <h3 class="product-name">Reflex Pro Volt Edition — سبز نئون</h3>
+            <div class="product-specs"><span>۴ پدال عقب</span><span>•</span><span>تریگر تطبیقی</span></div>
+            <div class="product-bottom">
+              <span class="product-price">۹,۴۵۰,۰۰۰ <small>تومان</small></span>
+              <button class="add-btn" data-add>＋</button>
+            </div>
+          </div>
+        </div>
+        <!-- Product 4 -->
+        <div class="product-card" data-cat="control" data-cursor="افزودن">
+          <div class="product-img-wrap">
+            <span class="product-badge">کمیاب</span>
+            <img src="./images/grid-mouse.jpg" alt="ماوس" />
+          </div>
+          <div class="product-info">
+            <div class="product-brand">Logitech G</div>
+            <h3 class="product-name">Superlight 2 — وزن ۶۰ گرم</h3>
+            <div class="product-specs"><span>HERO2 • 32K DPI</span><span>•</span><span>۹۵ ساعت شارژ</span></div>
+            <div class="product-bottom">
+              <span class="product-price">۶,۸۰۰,۰۰۰ <small>تومان</small></span>
+              <button class="add-btn" data-add>＋</button>
+            </div>
+          </div>
+        </div>
+        <!-- Product 5 -->
+        <div class="product-card" data-cat="setup" data-cursor="افزودن">
+          <div class="product-img-wrap">
+            <img src="./images/product-chair.jpg" alt="صندلی" />
+          </div>
+          <div class="product-info">
+            <div class="product-brand">Secretlab</div>
+            <h3 class="product-name">Titan Evo — چرم ناپا، ۲۰۲۵</h3>
+            <div class="product-specs"><span>ساپورت ۴ بعدی</span><span>•</span><span>مگنت بالشتک</span></div>
+            <div class="product-bottom">
+              <span class="product-price">۲۸,۵۰۰,۰۰۰ <small>تومان</small></span>
+              <button class="add-btn" data-add>＋</button>
+            </div>
+          </div>
+        </div>
+        <!-- Product 6 -->
+        <div class="product-card" data-cat="setup" data-cursor="افزودن">
+          <div class="product-img-wrap">
+            <span class="product-badge accent">ولت ادیشن</span>
+            <img src="./images/setup-dark.jpg" alt="ستاپ" />
+          </div>
+          <div class="product-info">
+            <div class="product-brand">VOLT LAB</div>
+            <h3 class="product-name">میز VOLT Desk 01 — با مدیریت کابل مخفی</h3>
+            <div class="product-specs"><span>۱۴۰×۷۰</span><span>•</span><span>شارژ وایرلس</span></div>
+            <div class="product-bottom">
+              <span class="product-price">۱۸,۹۰۰,۰۰۰ <small>تومان</small></span>
+              <button class="add-btn" data-add>＋</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MANIFESTO / ABOUT -->
+  <section class="manifesto" id="about">
+    <div class="container">
+      <div class="manifesto-grid">
+        <div class="manifesto-text">
+          <span class="en-label">03 / MANIFESTO</span>
+          <h2>ما برای<br><span class="accent-text">پیروزی</span><br>کیوریت می‌کنیم.</h2>
+          <p>
+            در ولت، ما به «تنوع زیاد» اعتقاد نداریم. ما به انتخاب درست اعتقاد داریم. هر محصول قبل از ورود به سایت، حداقل ۱۲۰ ساعت در <strong>VOLT LAB</strong> توسط تیم پرو پلیرهای ما تست می‌شود — از تاخیر ورودی تا خستگی مچ دست در سشن ۶ ساعته.
+            <br><br>
+            اگر محصولی نتواند در تورنمنت دوام بیاورد، جایی در ولت ندارد. ساده است.
+          </p>
+          <div class="manifesto-list">
+            <div class="m-item"><span>✓</span> تست تاخیر واقعی با 1000FPS camera</div>
+            <div class="m-item"><span>✓</span> تضمین اصالت و گارانتی ولت ۱۸ ماهه</div>
+            <div class="m-item"><span>✓</span> اسمبل و ستاپ رایگان در محل (تهران)</div>
+          </div>
+        </div>
+        <div class="manifesto-visual">
+          <div class="editorial-card">
+            <img src="./images/editorial-gamer.jpg" alt="گیمر" />
+            <div class="editorial-overlay">
+              <div class="quote">“از وقتی ستاپم را از ولت گرفتم، K/D ام از 1.2 به 2.4 رفت. شوخی نمی‌کنم.”</div>
+              <div class="quote-author">— آریا، Valorant Radiant / مشتری از ۱۴۰۲</div>
+            </div>
+          </div>
+          <div class="specs-float">
+            <div class="spec-row"><span>INPUT LAG</span><span>4.2ms ↓</span></div>
+            <div class="spec-row"><span>TESTED HOURS</span><span>128h</span></div>
+            <div class="spec-row"><span>APPROVAL</span><span>92% ✓</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LAB / CONFIGURATOR -->
+  <section class="lab" id="lab">
+    <div class="container">
+      <div class="lab-header">
+        <h2><span class="en-label">04 / VOLT LAB</span>لاب ولت — ستاپت را بساز</h2>
+        <p>کانفیگوراتور تعاملی ما، ستاپ رویایی‌ات را با بودجه‌ات بالانس می‌کند.</p>
+      </div>
+      <div class="lab-builder" id="builder">
+        <div class="builder-options">
+          <div class="builder-group">
+            <label>سبک بازی</label>
+            <div class="chip-group" id="styleGroup">
+              <button class="chip active" data-style="fps">FPS / شوتر</button>
+              <button class="chip" data-style="moba">MOBA / استراتژی</button>
+              <button class="chip" data-style="story">داستانی / تک‌نفره</button>
+            </div>
+          </div>
+          <div class="builder-group">
+            <label>بودجه ستاپ کامل</label>
+            <input type="range" id="budgetRange" min="30" max="150" value="65" />
+            <div class="budget-display"><span id="budgetValue">۶۵</span> میلیون تومان</div>
+          </div>
+          <div class="builder-group">
+            <label>اولویت</label>
+            <div class="chip-group" id="priorityGroup">
+              <button class="chip active" data-prio="perf">پرفورمنس</button>
+              <button class="chip" data-prio="aesthetic">زیبایی و نور</button>
+              <button class="chip" data-prio="comfort">راحتی طولانی</button>
+            </div>
+          </div>
+          <div class="builder-result" id="builderResult">
+            <div class="result-title">پیشنهاد ولت لب برای شما:</div>
+            <ul id="resultList">
+              <li>🖥️ PC: RTX 4070 Super + 7800X3D</li>
+              <li>⌨️ Wooting 80HE + Superlight 2</li>
+              <li>🎧 Nova Pro Wireless</li>
+            </ul>
+            <button class="btn btn-accent w-full">دریافت پیش‌فاکتور و مشاوره رایگان</button>
+          </div>
+        </div>
+        <div class="builder-visual">
+          <div class="builder-monitor">
+            <div class="monitor-screen">
+              <div class="screen-grid"></div>
+              <div class="screen-content" id="screenContent">
+                <div class="fps-counter">FPS: <span id="fpsVal">240</span></div>
+                <div class="latency">LAT: 6ms</div>
+              </div>
+            </div>
+            <div class="monitor-stand"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- JOURNAL -->
+  <section class="journal" id="mag">
+    <div class="container">
+      <div class="section-head row-head">
+        <h2 class="section-title"><span class="en-label">05 / JOURNAL</span>مجله ولت</h2>
+        <a href="#" class="link-arrow">همه مقالات ↗</a>
+      </div>
+      <div class="journal-grid">
+        <a href="#" class="journal-card journal-featured">
+          <div class="journal-img">
+            <img src="./images/setup-dark.jpg" alt="مقاله" />
+          </div>
+          <div class="journal-content">
+            <span class="journal-tag">راهنما • ۸ دقیقه</span>
+            <h3>چطور Input Lag واقعی را اندازه بگیریم؟ متد تست ولت لب</h3>
+            <p>ما با دوربین ۱۰۰۰ فریم و ابزار سفارشی، تاخیر واقعی را فراتر از اعداد مارکتینگ بررسی می‌کنیم.</p>
+          </div>
+        </a>
+        <a href="#" class="journal-card">
+          <div class="journal-img">
+            <img src="./images/product-keyboard.jpg" alt="کیبورد" />
+          </div>
+          <div class="journal-content">
+            <span class="journal-tag">بررسی • ۵ دقیقه</span>
+            <h3>Wooting 80HE: چرا پرو پلیرهای Valorant به Hall Effect مهاجرت کردند؟</h3>
+          </div>
+        </a>
+        <a href="#" class="journal-card">
+          <div class="journal-img">
+            <img src="./images/editorial-gamer.jpg" alt="گیمر" />
+          </div>
+          <div class="journal-content">
+            <span class="journal-tag">مصاحبه • ۶ دقیقه</span>
+            <h3>گفتگو با تیم قهرمان ESL ایران: ستاپ، روتین، و ذهنیت قهرمانی</h3>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWSLETTER & FOOTER -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="container">
+        <div class="newsletter">
+          <div class="newsletter-text">
+            <h3>وارد حلقه داخلی ولت شو.</h3>
+            <p>دراپ‌های کمیاب، کد تخفیف لاب، و مقالات فنی — فقط ماهی یک بار، بدون اسپم.</p>
+          </div>
+          <form class="newsletter-form" id="newsletterForm">
+            <input type="email" placeholder="ایمیل شما..." required />
+            <button type="submit" class="btn btn-accent">عضویت →</button>
+          </form>
+        </div>
+      </div>
+    </div>
+    <div class="footer-main container">
+      <div class="footer-brand">
+        <div class="footer-logo">VOLT<br><span>ولت</span></div>
+        <p>ساخته شده در تهران، برای گیمرهای جدی در سراسر ایران. از ۱۴۰۱ با عشق به فریم‌ریت بالا.</p>
+        <div class="socials">
+          <a href="#">اینستاگرام</a><a href="#">یوتیوب</a><a href="#">دیسکورد</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>فروشگاه</h4>
+        <a href="#">همه محصولات</a>
+        <a href="#">کنسول</a>
+        <a href="#">لوازم جانبی</a>
+        <a href="#">میز و صندلی</a>
+      </div>
+      <div class="footer-col">
+        <h4>ولت لب</h4>
+        <a href="#">درباره لب</a>
+        <a href="#">متد تست</a>
+        <a href="#">اسمبل سفارشی</a>
+        <a href="#">گارانتی</a>
+      </div>
+      <div class="footer-col">
+        <h4>خدمات</h4>
+        <a href="#">تماس</a>
+        <a href="#">ارسال و بازگشت</a>
+        <a href="#">سوالات متداول</a>
+        <a href="#">قوانین</a>
+      </div>
+    </div>
+    <div class="footer-bottom container">
+      <div class="footer-big-text">VOLT — ۱۴۰۴ — PLAY HARD.</div>
+      <div class="footer-legal">
+        <span>© ۱۴۰۴ ولت. تمام حقوق محفوظ است.</span>
+        <span>طراحی و توسعه با ◍ در تهران</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- TOAST -->
+  <div class="toast" id="toast">به سبد اضافه شد ✓</div>
+
+  <script src="./script.js"></script>
+</body>
+</html>
