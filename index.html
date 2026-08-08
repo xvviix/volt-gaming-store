@@ -14,12 +14,6 @@
 <body>
   <!-- NOISE -->
   <div class="noise"></div>
-  <!-- CURSOR -->
-  <div class="cursor" id="cursor">
-    <div class="cursor-dot"></div>
-    <div class="cursor-ring"></div>
-    <span class="cursor-label">مشاهده</span>
-  </div>
 
   <!-- PROGRESS -->
   <div class="scroll-progress" id="scrollProgress"></div>
@@ -44,7 +38,7 @@
           <span class="cart-count" id="cartCount">0</span>
         </button>
         <a href="#" class="btn btn-small btn-accent magnetic">ورود / عضویت</a>
-        <button class="burger" id="burger"><span></span><span></span></button>
+        <button class="burger" id="burger" aria-label="منو" aria-expanded="false"><span></span><span></span></button>
       </div>
     </div>
     <div class="mobile-nav" id="mobileNav">
@@ -103,7 +97,7 @@
       <div class="hero-visual">
         <div class="hero-image-wrap" id="heroTilt">
           <div class="hero-glow"></div>
-          <img src="./images/hero-console.jpg" alt="کنسول پرمیوم" class="hero-img" />
+          <img loading="lazy" src="./images/hero-console.jpg" alt="کنسول پرمیوم" class="hero-img" />
           <div class="hero-card floating-card">
             <div class="card-top">
               <span class="live-dot"></span>
@@ -138,8 +132,8 @@
         <p>هر دسته با دقت انتخاب شده، بدون شلوغی. فقط چیزی که یک پرو پلیر نیاز دارد.</p>
       </div>
       <div class="cat-grid">
-        <a href="#" class="cat-card cat-large" data-cursor="کاوش">
-          <img src="./images/setup-dark.jpg" alt="ستاپ کامل" />
+        <a href="#" class="cat-card cat-large">
+          <img loading="lazy" src="./images/setup-dark.jpg" alt="ستاپ کامل" />
           <div class="cat-overlay"></div>
           <div class="cat-content">
             <span class="cat-num">۰۱</span>
@@ -148,8 +142,8 @@
             <span class="cat-arrow">↗</span>
           </div>
         </a>
-        <a href="#" class="cat-card" data-cursor="کاوش">
-          <img src="./images/product-headset.jpg" alt="هدست" />
+        <a href="#" class="cat-card">
+          <img loading="lazy" src="./images/product-headset.jpg" alt="هدست" />
           <div class="cat-overlay"></div>
           <div class="cat-content">
             <span class="cat-num">۰۲</span>
@@ -158,8 +152,8 @@
             <span class="cat-arrow">↗</span>
           </div>
         </a>
-        <a href="#" class="cat-card" data-cursor="کاوش">
-          <img src="./images/product-keyboard.jpg" alt="کیبورد" />
+        <a href="#" class="cat-card">
+          <img loading="lazy" src="./images/product-keyboard.jpg" alt="کیبورد" />
           <div class="cat-overlay"></div>
           <div class="cat-content">
             <span class="cat-num">۰۳</span>
@@ -168,8 +162,8 @@
             <span class="cat-arrow">↗</span>
           </div>
         </a>
-        <a href="#" class="cat-card cat-wide" data-cursor="کاوش">
-          <img src="./images/product-chair.jpg" alt="صندلی گیمینگ" />
+        <a href="#" class="cat-card cat-wide">
+          <img loading="lazy" src="./images/product-chair.jpg" alt="صندلی گیمینگ" />
           <div class="cat-overlay"></div>
           <div class="cat-content">
             <span class="cat-num">۰۴</span>
@@ -199,11 +193,11 @@
 
       <div class="product-grid" id="productGrid">
         <!-- Product 1 -->
-        <div class="product-card" data-cat="audio" data-cursor="افزودن">
+        <div class="product-card" data-cat="audio">
           <div class="product-img-wrap">
             <span class="product-badge">جدید</span>
             <span class="product-like">♡</span>
-            <img src="./images/product-headset.jpg" alt="هدست" />
+            <img loading="lazy" src="./images/product-headset.jpg" alt="هدست" />
           </div>
           <div class="product-info">
             <div class="product-brand">SteelSeries × VOLT</div>
@@ -218,10 +212,10 @@
           </div>
         </div>
         <!-- Product 2 -->
-        <div class="product-card" data-cat="control" data-cursor="افزودن">
+        <div class="product-card" data-cat="control">
           <div class="product-img-wrap">
             <span class="product-badge accent">پرفروش</span>
-            <img src="./images/product-keyboard.jpg" alt="کیبورد" />
+            <img loading="lazy" src="./images/product-keyboard.jpg" alt="کیبورد" />
           </div>
           <div class="product-info">
             <div class="product-brand">Wooting</div>
@@ -234,9 +228,9 @@
           </div>
         </div>
         <!-- Product 3 -->
-        <div class="product-card" data-cat="control" data-cursor="افزودن">
+        <div class="product-card" data-cat="control">
           <div class="product-img-wrap">
-            <img src="./images/product-controller.jpg" alt="کنترلر" />
+            <img loading="lazy" src="./images/product-controller.jpg" alt="کنترلر" />
           </div>
           <div class="product-info">
             <div class="product-brand">SCUF × VOLT</div>
@@ -249,10 +243,10 @@
           </div>
         </div>
         <!-- Product 4 -->
-        <div class="product-card" data-cat="control" data-cursor="افزودن">
+        <div class="product-card" data-cat="control">
           <div class="product-img-wrap">
             <span class="product-badge">کمیاب</span>
-            <img src="./images/grid-mouse.jpg" alt="ماوس" />
+            <img loading="lazy" src="./images/grid-mouse.jpg" alt="ماوس" />
           </div>
           <div class="product-info">
             <div class="product-brand">Logitech G</div>
@@ -265,9 +259,9 @@
           </div>
         </div>
         <!-- Product 5 -->
-        <div class="product-card" data-cat="setup" data-cursor="افزودن">
+        <div class="product-card" data-cat="setup">
           <div class="product-img-wrap">
-            <img src="./images/product-chair.jpg" alt="صندلی" />
+            <img loading="lazy" src="./images/product-chair.jpg" alt="صندلی" />
           </div>
           <div class="product-info">
             <div class="product-brand">Secretlab</div>
@@ -280,10 +274,10 @@
           </div>
         </div>
         <!-- Product 6 -->
-        <div class="product-card" data-cat="setup" data-cursor="افزودن">
+        <div class="product-card" data-cat="setup">
           <div class="product-img-wrap">
             <span class="product-badge accent">ولت ادیشن</span>
-            <img src="./images/setup-dark.jpg" alt="ستاپ" />
+            <img loading="lazy" src="./images/setup-dark.jpg" alt="ستاپ" />
           </div>
           <div class="product-info">
             <div class="product-brand">VOLT LAB</div>
@@ -319,7 +313,7 @@
         </div>
         <div class="manifesto-visual">
           <div class="editorial-card">
-            <img src="./images/editorial-gamer.jpg" alt="گیمر" />
+            <img loading="lazy" src="./images/editorial-gamer.jpg" alt="گیمر" />
             <div class="editorial-overlay">
               <div class="quote">“از وقتی ستاپم را از ولت گرفتم، K/D ام از 1.2 به 2.4 رفت. شوخی نمی‌کنم.”</div>
               <div class="quote-author">— آریا، Valorant Radiant / مشتری از ۱۴۰۲</div>
@@ -401,7 +395,7 @@
       <div class="journal-grid">
         <a href="#" class="journal-card journal-featured">
           <div class="journal-img">
-            <img src="./images/setup-dark.jpg" alt="مقاله" />
+            <img loading="lazy" src="./images/setup-dark.jpg" alt="مقاله" />
           </div>
           <div class="journal-content">
             <span class="journal-tag">راهنما • ۸ دقیقه</span>
@@ -411,7 +405,7 @@
         </a>
         <a href="#" class="journal-card">
           <div class="journal-img">
-            <img src="./images/product-keyboard.jpg" alt="کیبورد" />
+            <img loading="lazy" src="./images/product-keyboard.jpg" alt="کیبورد" />
           </div>
           <div class="journal-content">
             <span class="journal-tag">بررسی • ۵ دقیقه</span>
@@ -420,7 +414,7 @@
         </a>
         <a href="#" class="journal-card">
           <div class="journal-img">
-            <img src="./images/editorial-gamer.jpg" alt="گیمر" />
+            <img loading="lazy" src="./images/editorial-gamer.jpg" alt="گیمر" />
           </div>
           <div class="journal-content">
             <span class="journal-tag">مصاحبه • ۶ دقیقه</span>
